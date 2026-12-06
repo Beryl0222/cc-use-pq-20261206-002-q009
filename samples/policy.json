@@ -1,0 +1,15 @@
+{
+  "inner": [1, 2, 1],
+  "outer": [1, 2, 3, 2, 1],
+  "minSupport": 0.72,
+  "minFlat": 80,
+  "exposureReference": 1,
+  "minResponse": 0.08,
+  "focusMargin": 0.12,
+  "footprintFraction": 0.32,
+  "proximity": 2,
+  "minimumArea": 2,
+  "edgeInset": 2,
+  "bins": [8, 16, 32],
+  "maxCandidates": 160
+}
